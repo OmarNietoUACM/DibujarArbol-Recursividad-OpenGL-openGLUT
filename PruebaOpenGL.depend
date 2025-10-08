@@ -1,8 +1,9 @@
 # depslib dependency file v1.0
-1759452049 source:c:\users\omar\documents\codeblock_ws\pruebaopengl\main.cpp
-	<GLUT/glut.h>
+1759798841 source:c:\users\omar\documents\codeblock_ws\pruebaopengl\main.cpp
 	<GL/glut.h>
 	<stdlib.h>
+	<cmath>
+	"vector.h"
 
 1426371328 c:\program files\codeblocks\mingw\x86_64-w64-mingw32\include\gl\glut.h
 	"freeglut_std.h"
@@ -873,4 +874,9 @@
 
 1526093414 c:\program files\codeblocks\mingw\x86_64-w64-mingw32\include\gl\glu.h
 	<GL/gl.h>
+
+1759795753 source:c:\users\omar\documents\codeblock_ws\pruebaopengl\src\vector.cpp
+	"Vector.h"
+
+1759795753 c:\users\omar\documents\codeblock_ws\pruebaopengl\include\vector.h
 
